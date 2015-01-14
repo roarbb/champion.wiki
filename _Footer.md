@@ -1,1 +1,1 @@
-&copy; Matej Sajgal
+&copy; Matej Sajgal &middot; [sajgal.com](http://www.sajgal.com)
